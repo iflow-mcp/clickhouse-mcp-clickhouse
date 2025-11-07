@@ -1,5 +1,5 @@
 [project]
-name = "mcp-clickhouse"
+name = "iflow-mcp_mcp-clickhouse"
 version = "0.1.12"
 description = "An MCP server for ClickHouse."
 readme = "README.md"
